@@ -1,0 +1,10 @@
+name: Bug report
+description: Report a bug. You have 7 days to apply for membership at https://join.pycal.org.
+labels: ["bug-report"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+    validations:
+      required: true
